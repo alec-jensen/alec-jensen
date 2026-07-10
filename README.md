@@ -1,8 +1,6 @@
 <h1 align="left">Hi , I'm Alec Jensen</h1>
 <h3 align="left">A full stack software developer.</h3>
-<p align="left"><a href="https://www.alecj.tk/" target="_blank">My Website</a></p>
-
-<p align="left"><a href="https://github.com/anuraghazra/github-readme-stats" target="_blank"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=alec-jensen&theme=transparent"/></a></p>
+<p align="left"><a href="https://www.alecj.com/" target="_blank">My Website</a></p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alec-jensen&label=Profile%20views&color=0e75b6&style=flat" alt="alec-jensen" /> </p>
 
