@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:G;src:url(google-sans-flex.woff2);font-weight:400 900;font-stretch:100% 112%}
+@font-face{font-family:DM;src:url(dm-mono.woff2)}
+*{box-sizing:border-box;margin:0}body{font:460 25px/1.42 G;width:830px}
+section{position:relative;overflow:hidden;width:830px;border-radius:56px;padding:46px 52px 50px;margin-bottom:30px}
+.half{width:407px;border-radius:44px;padding:36px 34px 38px;height:322px}
+h1,h2{font-weight:800;font-stretch:112%;letter-spacing:-.035em;line-height:.88}h2{font-size:92px}.half h2{font-size:64px}.half{font-size:23px;line-height:1.36}
+p{margin-top:24px}
+.sky{background:#8ecbe0;color:#0d2630;--box:#0d2630}.red{background:#cc3b28;color:#fff4e6;--box:#2a0d09}.wine{background:#5a1a1c;color:#ffeeda}.amber{background:#f2b035;color:#2c1a00}.ink{background:#1c1310;color:#ffeeda}
+#hero{height:480px}#hero h1{position:absolute;inset:112px 48px auto;font-size:157px;line-height:.82}#hero h1 span{display:block}#hero h1 span+span{text-align:right}
+.blob{position:absolute;right:42px;top:20px;width:290px;height:192px;border-radius:102px 102px 26px 102px;rotate:3deg;background:#8ecbe0;color:#0d2630;display:flex;align-items:center;padding-left:52px;font-weight:850;font-stretch:112%;font-size:58px;line-height:.88;letter-spacing:-.045em}
+.dot{position:absolute;left:50px;top:232px;width:142px;height:142px;border-radius:50%;background:#cc3b28;color:#fff4e6;display:grid;place-items:center;font-weight:850;font-stretch:112%;font-size:50px;letter-spacing:-.045em;rotate:-6deg}
+#hero p{position:absolute;left:52px;bottom:38px;font-weight:540;font-size:24px;margin:0;white-space:nowrap;letter-spacing:-.01em}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:32px}.flow span{position:relative;background:var(--box);color:#dff3fa;font-weight:720;font-size:23px;height:100px;border-radius:24px;display:grid;place-items:center}.flow span:nth-child(even){border-radius:50px 50px 24px 24px}.flow span+span::before{content:"";position:absolute;left:-13px;top:42px;width:14px;height:18px;background:var(--box)}
+.nine{position:absolute;right:52px;top:38px;font-weight:900;font-size:128px;line-height:.8;letter-spacing:-.06em}.nine small{display:block;font-size:21px;line-height:1.2;letter-spacing:0;font-weight:620;margin-top:20px}
+pre{font:21px/1.6 DM;background:var(--box);color:#ffeeda;border-radius:30px;padding:26px 30px;margin-top:30px}pre b{font-weight:400;color:#ff9e7a}pre i{font-style:normal;color:#e9e08a}
+#links{padding:0;margin:0;border-radius:0;display:flex;gap:12px}
+.pill{display:inline-block;width:max-content;background:#ffeeda;color:#1c1310;border-radius:99px;padding:15px 30px;font-weight:680;font-size:24px;line-height:1.2}
+</style>
+<section id="hero" class="ink"><div class="blob">Robot<br>boats</div><div class="dot">SOS</div><h1><span>Alec</span><span>Jensen</span></h1><p>Compilers, autonomous robots and the infrastructure under them.</p></section>
+<section id="firescript" class="red"><h2>firescript</h2><p>A statically typed language with compile-time ownership. The compiler assembles its own x86-64 and writes the .exe itself.</p><pre><b>fn</b> fibonacci(n: <i>int8</i>) -> <i>int8</i> {
+    <b>if</b> (n &lt;= 1i8) { <b>return</b> n; }
+    <b>return</b> fibonacci(n - 1i8) + fibonacci(n - 2i8);
+}</pre></section>
+<section id="roboboat" class="sky"><div class="nine">9th<small>in 2024, and 9th<br>of 27 in 2025</small></div><h2 style="font-size:86px">RoboBoat</h2><p style="max-width:440px">Buoy detection, sensor fusion and mapping for a boat that drives itself.</p><div class="flow"><span>Sense</span><span>Detect</span><span>Match</span><span>Map</span><span>Act</span></div></section>
+<section id="rosman" class="wine half"><h2>rosman</h2><p>Runs ROS 2 in Docker so it feels installed. One file in the repo picks the release. Linux, and Windows without WSL.</p></section>
+<section id="homelab" class="amber half"><h2>Homelab</h2><p>The self-hosted apps I’d recommend, and how to start with your own.</p></section>
+<section id="hackathons" style="background:#e9e08a;color:#26230a"><h2 style="font-size:78px">Hackathons</h2><p><b style="font-weight:750">Beacon</b> passes encrypted SOS messages between phones over Bluetooth when cell service is down. <b style="font-weight:750">chorus</b> works out who’s stuck from a webcam.</p></section>
+<div class="pill" id="site">alecj.com</div>
