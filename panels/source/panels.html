@@ -16,14 +16,21 @@ p{margin-top:24px}
 pre{font:21px/1.6 DM;background:var(--box);color:#ffeeda;border-radius:30px;padding:26px 30px;margin-top:30px}pre b{font-weight:400;color:#ff9e7a}pre i{font-style:normal;color:#e9e08a}
 #links{padding:0;margin:0;border-radius:0;display:flex;gap:12px}
 .pill{display:inline-block;width:max-content;background:#ffeeda;color:#1c1310;border-radius:99px;padding:15px 30px;font-weight:680;font-size:24px;line-height:1.2}
+.dark{background:#2a1e19;color:#ffeeda}
+.dot{flex-direction:column;display:flex;justify-content:center;align-items:center;line-height:.9}.dot small{font-size:15px;font-weight:650;letter-spacing:0;margin-top:8px}
+.badge{position:absolute;right:46px;top:36px;background:#e9e08a;color:#26230a;font-weight:850;font-stretch:112%;letter-spacing:-.045em;line-height:.88;text-align:center;width:170px;height:142px;border-radius:12% 50% 12% 50%/14% 60% 14% 60%;rotate:-4deg;font-size:38px;display:flex;flex-direction:column;justify-content:center}.badge small{font-size:15px;font-weight:650;letter-spacing:0;margin-top:10px}
+.photo{position:absolute;right:0;top:0;width:400px;height:100%;object-fit:cover;object-position:45% 60%;border-radius:190px 0 0 56px}
 </style>
-<section id="hero" class="ink"><div class="blob">Robot<br>boats</div><div class="dot">SOS</div><h1><span>Alec</span><span>Jensen</span></h1><p>Compilers, autonomous robots and the infrastructure under them.</p></section>
-<section id="firescript" class="red"><h2>firescript</h2><p>A statically typed language with compile-time ownership. The compiler assembles its own x86-64 and writes the .exe itself.</p><pre><b>fn</b> fibonacci(n: <i>int8</i>) -> <i>int8</i> {
-    <b>if</b> (n &lt;= 1i8) { <b>return</b> n; }
-    <b>return</b> fibonacci(n - 1i8) + fibonacci(n - 2i8);
-}</pre></section>
-<section id="roboboat" class="sky"><div class="nine">9th<small>in 2024, and 9th<br>of 27 in 2025</small></div><h2 style="font-size:86px">RoboBoat</h2><p style="max-width:440px">Buoy detection, sensor fusion and mapping for a boat that drives itself.</p><div class="flow"><span>Sense</span><span>Detect</span><span>Match</span><span>Map</span><span>Act</span></div></section>
-<section id="rosman" class="wine half"><h2>rosman</h2><p>Runs ROS 2 in Docker so it feels installed. One file in the repo picks the release. Linux, and Windows without WSL.</p></section>
-<section id="homelab" class="amber half"><h2>Homelab</h2><p>The self-hosted apps I’d recommend, and how to start with your own.</p></section>
-<section id="hackathons" style="background:#e9e08a;color:#26230a"><h2 style="font-size:78px">Hackathons</h2><p><b style="font-weight:750">Beacon</b> passes encrypted SOS messages between phones over Bluetooth when cell service is down. <b style="font-weight:750">chorus</b> works out who’s stuck from a webcam.</p></section>
+<section id="hero" class="ink"><div class="blob">Robot<br>boats</div><div class="dot">SOS<small>with no signal</small></div><h1><span>Alec</span><span>Jensen</span></h1><p>I build a programming language, robotics tools, and other software.</p></section>
+<section id="firescript" class="red"><div class="badge">No<br>linker<small>or C compiler</small></div><h2>firescript</h2><p style="max-width:520px">A compiled language for people who like Python but wish it were stricter. It has its own x86-64 backend and assembler.</p><pre>a: <i>string</i> = <i>"fire"</i>;
+b: <i>string</i> = <b>move</b> a;
+println(a);
+
+<b>ERROR</b> Use-after-move error: variable 'a' was moved</pre></section>
+<section id="roboboat" class="sky" style="height:392px"><img class="photo" src="boat.webp"><h2 style="font-size:72px">RoboBoat</h2><p style="max-width:330px">Software for boats that drive themselves. I trained a model that finds buoys, matched it to LiDAR, and wrote the map the boat steers by.</p></section>
+<section id="rosman" class="wine half"><h2>rosman</h2><p>Runs any ROS 2 release in Docker on Linux or Windows, so it feels like it’s installed. A file in each repo picks the release.</p></section>
+<section id="sofar" class="sky half"><h2>sofar</h2><p>A self-hosted budgeting app that matches a friend paying you back to the dinner it was for, and can undo any decision.</p></section>
+<section id="hackathons" style="background:#e9e08a;color:#26230a"><h2 style="font-size:78px">Hackathons</h2><p>When the cell towers are down, <b style="font-weight:750">Beacon</b> passes your encrypted SOS from phone to phone over Bluetooth until it reaches help. It works between Android and iPhone.</p></section>
+<section id="kidney-bot" class="dark half"><h2>kidney bot</h2><p>A Discord bot for moderation and music that scores new members to catch raids and scammers.</p></section>
+<section id="homelab" class="amber half"><h2>Homelab</h2><p>The self-hosted apps I use for my files, photos, and email.</p></section>
 <div class="pill" id="site">alecj.com</div>

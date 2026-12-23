@@ -7,7 +7,7 @@ const browser = await chromium.launch({ channel: 'chrome' });
 const page = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 900, height: 900 } });
 await page.goto(new URL('panels.html', here).href);
 await page.evaluate(() => document.fonts.ready);
-for (const id of ['hero', 'firescript', 'roboboat', 'rosman', 'homelab', 'hackathons', 'site']) {
+for (const id of ['hero', 'firescript', 'roboboat', 'rosman', 'sofar', 'hackathons', 'kidney-bot', 'homelab', 'site']) {
 	const path = decodeURIComponent(new URL(`../${id}.png`, here).pathname).replace(/^\/(\w:)/, '$1');
 	await page.locator('#' + id).screenshot({ path, omitBackground: true });
 }
